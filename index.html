@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Prombot</title>
+
+<meta name="description" content="Create and discover AI tools with Prombot. Available on the App Store and Google Play.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:#0f172a;
+    color:white;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+        radial-gradient(circle at top,#2563eb55 0%,transparent 45%),
+        radial-gradient(circle at bottom,#9333ea40 0%,transparent 45%);
+    z-index:-1;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:120px 24px;
+    text-align:center;
+}
+
+h1{
+    font-size:60px;
+    font-weight:800;
+    letter-spacing:-2px;
+}
+
+.subtitle{
+    margin-top:18px;
+    color:#cbd5e1;
+    font-size:22px;
+    line-height:1.6;
+    max-width:650px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:55px;
+}
+
+.button{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+
+    width:250px;
+    height:68px;
+
+    text-decoration:none;
+    color:white;
+
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.12);
+    border-radius:18px;
+
+    backdrop-filter:blur(12px);
+
+    transition:.25s;
+}
+
+.button:hover{
+    transform:translateY(-5px);
+    background:rgba(255,255,255,.13);
+    box-shadow:0 20px 45px rgba(37,99,235,.25);
+}
+
+.icon{
+    font-size:28px;
+}
+
+.store{
+    text-align:left;
+}
+
+.store small{
+    display:block;
+    color:#cbd5e1;
+    font-size:12px;
+}
+
+.store strong{
+    font-size:20px;
+}
+
+.footer{
+    margin-top:90px;
+    color:#94a3b8;
+    font-size:14px;
+}
+
+@media(max-width:700px){
+
+h1{
+    font-size:42px;
+}
+
+.subtitle{
+    font-size:18px;
+}
+
+.button{
+    width:100%;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Prombot</h1>
+
+<p class="subtitle">
+Create powerful AI tools in minutes.<br>
+Discover tools created by the community and never write the same prompt twice.
+</p>
+
+<div class="buttons">
+
+<a class="button" href="https://apps.apple.com/us/app/prombot/id6760984113" target="_blank">
+
+<div class="icon"></div>
+
+<div class="store">
+<small>Download on the</small>
+<strong>App Store</strong>
+</div>
+
+</a>
+
+<a class="button" href="https://play.google.com/store/apps/details?id=com.aitoolapp2.ai_tool_app_3" target="_blank">
+
+<div class="icon">▶</div>
+
+<div class="store">
+<small>Get it on</small>
+<strong>Google Play</strong>
+</div>
+
+</a>
+
+</div>
+
+<div class="footer">
+© 2026 Prombot. All rights reserved.
+</div>
+
+</div>
+
+</body>
+</html>
